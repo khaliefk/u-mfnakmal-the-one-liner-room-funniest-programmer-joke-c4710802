@@ -3,7 +3,7 @@
 
 import os
 
-JOKE = "The bug only reproduced in production, so I renamed production to staging and closed the ticket."
+JOKE = "The bug only reproduced in production, so I renamed production to staging and marked the ticket 'cannot reproduce'."
 
 def main():
     os.makedirs("/output", exist_ok=True)

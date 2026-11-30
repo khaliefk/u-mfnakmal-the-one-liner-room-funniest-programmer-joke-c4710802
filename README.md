@@ -8,7 +8,7 @@ Entry for [The One-Liner Room: Funniest Programmer Joke](https://make.fun/bounty
 
 ## The joke
 
-> The bug only reproduced in production, so I renamed production to staging and closed the ticket.
+> The bug only reproduced in production, so I renamed production to staging and marked the ticket 'cannot reproduce'.
 
 ## Run
 
@@ -16,4 +16,4 @@ Entry for [The One-Liner Room: Funniest Programmer Joke](https://make.fun/bounty
 python3 main.py
 ```
 
-Writes the joke to `/output/entry.txt` (96 characters, under the 140 cap).
+Writes the joke to `/output/entry.txt` (115 characters, under the 140 cap).
